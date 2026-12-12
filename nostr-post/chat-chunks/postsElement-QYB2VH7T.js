@@ -1,0 +1,18 @@
+(()=>{const r=globalThis.customElements;if(!r||r.npOnce)return;const d=r.define;r.define=function(n,c,o){if(!this.get(n))d.call(this,n,c,o)};r.npOnce=true})();
+import"./chunk-IXTMRGH5.js";import"./chunk-YKLSMV62.js";import"./chunk-DC2IP3V2.js";import"./chunk-BFKZ7TKW.js";import"./chunk-PX6XSOV5.js";import{g as m}from"./chunk-BCKXJMGY.js";import"./chunk-AUWJYELO.js";import"./chunk-XNATTPV7.js";import"./chunk-VVXCRJIO.js";import"./chunk-R5BGWEVQ.js";import"./chunk-UFSYTJUK.js";import"./chunk-6MK4HZBB.js";import"./chunk-6MB4YYUX.js";import"./chunk-HX42NYLF.js";import"./chunk-UGYCQWNO.js";import"./chunk-KI3FDJC5.js";import"./chunk-DXRK5S27.js";import"./chunk-XSSHXRK4.js";import"./chunk-C7CLT3FV.js";import"./chunk-T2NDYMVM.js";import{a as $}from"./chunk-4VHSBECI.js";import"./chunk-D3WNQLMN.js";import{b as _,c as u,g as v,m as y,n as g,o as w,p as h,q as f}from"./chunk-AS4TUA32.js";import{a as b}from"./chunk-QMPP3PJJ.js";import"./chunk-GMNBLYZ6.js";import"./chunk-WUJQ3G2Y.js";import"./chunk-H6IM7W6A.js";import"./chunk-CJN5ZZLF.js";import{e as d}from"./chunk-YKWON64D.js";import"./chunk-5TDOFC73.js";import"./chunk-HH2S3UYE.js";import"./chunk-SJXM6AWM.js";import"./chunk-GKO6YHAL.js";import"./chunk-2GQXHVVD.js";import"./chunk-ZHUS66SM.js";import"./chunk-PIYJS5AJ.js";import"./chunk-YU6FPAGW.js";import"./chunk-D4SA55RI.js";import"./chunk-AWPY6VAO.js";var a=function(r,t,e,s){var i=arguments.length,o=i<3?t:s===null?s=Object.getOwnPropertyDescriptor(t,e):s,n;if(typeof Reflect=="object"&&typeof Reflect.decorate=="function")o=Reflect.decorate(r,t,e,s);else for(var c=r.length-1;c>=0;c--)(n=r[c])&&(o=(i<3?n(o):i>3?n(t,e,o):n(t,e))||o);return i>3&&o&&Object.defineProperty(t,e,o),o},O=new Map,S=[{kinds:[1]}];async function C(r,t,e){let s=`${r.pubkey}:${t}`,i=O.get(s);if(i)return i;let o=await m()?.();if(!o)return;let n=r.conversation(t),c=n?d(n,r.pubkey,e):t,l=b(r,t,c,o);return O.set(s,l),l}var p=class extends g{constructor(){super(...arguments),this.conversation="",this.messages=$,this._status="opening",this._posts=[]}static{this.styles=[...y,_`
+      :host {
+        display: flex;
+        flex-direction: column;
+        gap: var(--np-space-3);
+      }
+      p {
+        margin: 0;
+        color: var(--np-color-on-surface-variant);
+      }
+    `]}updated(t){(t.has("chat")||t.has("conversation"))&&this._open()}disconnectedCallback(){super.disconnectedCallback(),this._unsubscribe?.(),this._unsubscribe=void 0}async _open(){let{chat:t,conversation:e}=this;if(this._unsubscribe?.(),this._unsubscribe=void 0,!t||!e)return;this._status="opening";let s=await C(t,e,this.messages.you),i=await s?.start();if(!s||!i?.success){this._status="notOpen";return}let o=async()=>{let n=await s.store.query(S);this._posts=n.success?n.data:[]};this._unsubscribe=s.store.subscribe(S,()=>{o()}),this._status="open",await o()}render(){let{messages:t,_status:e}=this;return e==="opening"?u`<p role="status">${t.postsOpening}</p>`:e==="notOpen"?u`<div class="np-message np-error" part="error" role="alert">${t.postsNotOpen}</div>
+        <button type="button" class="np-button np-outlined" part="button" @click=${()=>{this._open()}}>
+          ${t.retry}
+        </button>`:u`<p>${t.postsAbout}</p>
+      <nostr-post-composer auto-publish hide-header .space=${this.conversation}></nostr-post-composer>
+      ${this._posts.length?this._posts.map(s=>u`<nostr-post-view .event=${s}></nostr-post-view>`):v}`}};a([h({attribute:!1})],p.prototype,"chat",void 0);a([h()],p.prototype,"conversation",void 0);a([h({attribute:!1})],p.prototype,"messages",void 0);a([f()],p.prototype,"_status",void 0);a([f()],p.prototype,"_posts",void 0);p=a([w("np-chat-posts")],p);export{p as NpChatPosts};
+//# sourceMappingURL=postsElement-QYB2VH7T.js.map

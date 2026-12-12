@@ -1,0 +1,3 @@
+(()=>{const r=globalThis.customElements;if(!r||r.npOnce)return;const d=r.define;r.define=function(n,c,o){if(!this.get(n))d.call(this,n,c,o)};r.npOnce=true})();
+import{i as n}from"./chunk-GMNBLYZ6.js";import{h as o,i as u}from"./chunk-WUJQ3G2Y.js";function f(a,e,c,p){let t=n(a,e),r=o({name:e,keys:t,open:p}),d=u({id:e,name:c,store:r});return{store:r,keys:t,start:async()=>{if(t.ring().length>0)return{success:!0,data:void 0};if(!t.canRotate())return t.request();let s=await t.rotate();return s.success?t.request():s},stop:()=>{d(),r.stop(),t.stop()}}}export{f as a};
+//# sourceMappingURL=chunk-QMPP3PJJ.js.map

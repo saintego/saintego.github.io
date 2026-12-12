@@ -1,0 +1,3 @@
+(()=>{const r=globalThis.customElements;if(!r||r.npOnce)return;const d=r.define;r.define=function(n,c,o){if(!this.get(n))d.call(this,n,c,o)};r.npOnce=true})();
+import{c as a,d as b,e as c,f as d,g as e,h as f}from"./chunk-B7YZYAZF.js";import"./chunk-DZ2OJTKE.js";import"./chunk-ICYA3CSD.js";import"./chunk-VVXCRJIO.js";import"./chunk-R5BGWEVQ.js";import"./chunk-UFSYTJUK.js";import"./chunk-UGYCQWNO.js";import"./chunk-KI3FDJC5.js";import"./chunk-DXRK5S27.js";import"./chunk-AS4TUA32.js";import"./chunk-PIYJS5AJ.js";import"./chunk-AWPY6VAO.js";export{b as DEFAULT_LINKS_MESSAGES,c as NpEmbed,d as NpLink,f as NpLinksInput,e as NpLinksView,a as linksPlugin};
+//# sourceMappingURL=web-M6TAXFID.js.map
